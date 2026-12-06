@@ -1,0 +1,99 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e8e6e1;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+}
+
+.card-container {
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: center;
+    gap: 24px;
+
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 300px;
+    padding: 32px;
+
+    background-color: #ffffff;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.5;
+    text-align: center;
+    color: inherit;
+    overflow-wrap: anywhere;
+
+    cursor: pointer;
+}
+
+.card:focus-visible {
+    outline: 2px solid #777777;
+    outline-offset: 5px;
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .card {
+        min-height: 240px;
+        padding: 30px;
+        font-size: 20px;
+    }
+}
+
+.controls {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+#shuffle-all {
+    background: transparent;
+    border: 1px solid #999999;
+    border-radius: 0;
+    padding: 12px 24px;
+
+    font-family: inherit;
+    font-size: 14px;
+    color: #333333;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#shuffle-all:hover {
+    background-color: #ffffff;
+}
+
+#shuffle-all:focus-visible {
+    outline: 2px solid #777777;
+    outline-offset: 4px;
+}
